@@ -10,7 +10,7 @@ This is an early version of a fan mod. Expect rough edges.
 - SteamVR, Virtual Desktop or Meta Quest Link
 
 ## How to play
-1. Download **Kingdom Hearts VR.exe** from the [latest release](../../releases/latest).
+1. Download **Kingdom_Hearts_VR.exe** from the [latest release](../../releases/latest).
 2. Open it and choose **Set up VR**.
 3. Connect your headset, then choose **Play in VR**.
 
